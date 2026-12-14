@@ -1,0 +1,31 @@
+{
+  "name": "EFREI Jour 2 · Hyperledger Fabric",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/go:1": {
+      "version": "1.25"
+    }
+  },
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "onCreateCommand": "bash .devcontainer/installer.sh",
+  "postStartCommand": "bash Fabric/tp.sh auto",
+  "postAttachCommand": "cat .devcontainer/bienvenue.txt",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "Fabric/README.md"
+      ]
+    },
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "terminal.integrated.cwd": "${workspaceFolder}/Fabric"
+      }
+    }
+  }
+}
