@@ -41,11 +41,14 @@ for _ in $(seq 1 60); do docker info >/dev/null 2>&1 && break; sleep 2; done
 if docker info >/dev/null 2>&1; then
   etape 'Images Docker Fabric (5 téléchargements simultanés)'
   # Préchargement parallèle ; install-fabric.sh les retrouve ensuite en cache et pose les étiquettes attendues.
+  pids_images=()
   for image in fabric-peer:$FABRIC_VERSION fabric-orderer:$FABRIC_VERSION fabric-ccenv:$FABRIC_VERSION \
                fabric-baseos:$FABRIC_VERSION fabric-ca:$CA_VERSION; do
     docker pull -q "ghcr.io/hyperledger/$image" >>"$journal" 2>&1 &
+    pids_images+=("$!")
   done
-  wait || true
+  # Attendre seulement les images : un « wait » général ferait perdre le résultat des programmes et de Go.
+  for pid in "${pids_images[@]}"; do wait "$pid" || true; done
   bash install-fabric.sh --fabric-version "$FABRIC_VERSION" --ca-version "$CA_VERSION" docker >>"$journal" 2>&1
 else
   etape 'Docker indisponible : les images seront téléchargées au lancement.'

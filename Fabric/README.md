@@ -4,7 +4,7 @@ Vous manipulez un **réseau Fabric de test** : deux organisations (Org1 et Org2)
 
 ## 0. Ouvrir l'environnement : à faire le matin, à la pause
 
-L'installation prend une dizaine de minutes : lancez-la **le matin, à la pause de 10 h 30**, pour qu'elle soit finie à 14 h 10.
+L'installation prend une dizaine de minutes : lancez-la **le matin, à la pause de 10 h 20**, pour qu'elle soit finie à 14 h 10.
 
 1. Sur la page du dépôt : **Code → Codespaces → ⋯ → New with options**, choisir **4-core**, puis **Create codespace**.
 2. Laissez l'onglet ouvert pendant la pause. L'installation se fait seule ; le terminal affiche « Installation terminée ».
