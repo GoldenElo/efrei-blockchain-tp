@@ -8,7 +8,7 @@ Bouton vert **Code** puis **Download ZIP**, puis décompressez l'archive.
 
 ## Ouvrir l'environnement Fabric (TP Hyperledger)
 
-Bouton vert **Code** → onglet **Codespaces** → **⋯** → **New with options**, machine **4-core**, puis **Create codespace**. À faire **le matin, à la pause de 10 h 30** : l'installation prend une dizaine de minutes. Il faut un compte GitHub (gratuit). Suivez ensuite [`Fabric/README.md`](Fabric/README.md).
+Bouton vert **Code** → onglet **Codespaces** → **⋯** → **New with options**, machine **4-core**, puis **Create codespace**. À faire **le matin, à la pause de 10 h 20** : l'installation prend une dizaine de minutes. Il faut un compte GitHub (gratuit). Suivez ensuite [`Fabric/README.md`](Fabric/README.md).
 
 ## Contenu
 
