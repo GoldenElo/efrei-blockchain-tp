@@ -67,7 +67,13 @@ invoquer() {
 interroger() {
   organisation "$1"
   montrer "peer chaincode query -C $canal -n $cc -c '$2'  (lecture par le pair d'Org$1)"
-  peer chaincode query -C "$canal" -n "$cc" -c "$2" | python3 -m json.tool
+  local resultat
+  resultat=$(peer chaincode query -C "$canal" -n "$cc" -c "$2") || exit 1
+  # Registre vide : le contrat renvoie une réponse vide (ou null), qui n'est pas du JSON affichable.
+  if [[ -z "${resultat//[[:space:]]/}" || "$resultat" == null ]]; then
+    echo 'Aucun actif dans le registre. Créer le premier : bash tp.sh creer EG-101'; return 0
+  fi
+  python3 -m json.tool <<<"$resultat"
 }
 case "${1:-}" in
   lancer)
