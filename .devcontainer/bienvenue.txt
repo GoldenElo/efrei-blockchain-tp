@@ -1,8 +1,8 @@
 
   EFREI · Module 4 · Jour 2 · TP Hyperledger Fabric
   ─────────────────────────────────────────────────
-  Le terminal est ouvert dans le dossier Fabric.
-  Le réseau démarre tout seul à l'ouverture du Codespace (3 à 6 minutes).
+  Tapez les commandes ci-dessous dans ce terminal.
+  Le réseau démarre tout seul à l'ouverture du Codespace (2 à 4 minutes).
   1. bash tp.sh etat            (attendre « Réseau prêt. »)
   2. bash tp.sh creer  EG-1xx   (votre identifiant de binôme)
   3. Suivez le README.md, étape par étape.

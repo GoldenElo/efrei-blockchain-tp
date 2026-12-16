@@ -14,7 +14,7 @@
   },
   "onCreateCommand": "bash .devcontainer/installer.sh",
   "postStartCommand": "bash Fabric/tp.sh auto",
-  "postAttachCommand": "cat .devcontainer/bienvenue.txt",
+  "postAttachCommand": "bash Fabric/tp.sh auto; cat .devcontainer/bienvenue.txt",
   "customizations": {
     "codespaces": {
       "openFiles": [
