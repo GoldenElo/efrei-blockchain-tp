@@ -6,7 +6,7 @@ Vous manipulez un **réseau Fabric de test** : deux organisations (Org1 et Org2)
 
 **Ce qu'il vous faut** : un navigateur et un compte GitHub (gratuit, à créer sur https://github.com/signup). **Rien à installer ni à télécharger, aucune commande `git clone`** : GitHub crée pour vous une machine en ligne (un « Codespace »), y copie les fichiers et installe Fabric tout seul. Aucun portefeuille, aucune donnée réelle.
 
-**Vos réponses** (questions Q1 à Q9) vont en **page 4 du cahier**. Les numéros des étapes de ce README diffèrent légèrement de ceux du livret ; les questions Q1 à Q9 sont les mêmes.
+**Vos réponses** (questions Q1 à Q9) vont en **page 4 du cahier**.
 
 ## 0. Ouvrir l'environnement : le matin, à la pause de 10 h 20
 
@@ -21,7 +21,7 @@ L'installation prend une dizaine de minutes : lancez-la **à la pause de 10 h 20
 7. L'installation est finie quand le message de bienvenue **« EFREI · Module 4 »** s'affiche dans le **terminal**, la zone noire ou blanche en bas de l'écran.
 8. Vous pouvez fermer l'onglet : le Codespace s'arrête seul après 30 minutes d'inactivité et garde tout ce qui est installé.
 
-## À 14 h 10 : rouvrir le Codespace et attendre le réseau
+## 1. À 14 h 10 : rouvrir le Codespace et attendre le réseau
 
 1. Rouvrez https://github.com/codespaces et cliquez sur le nom de votre Codespace (ou : bouton vert **Code → Codespaces →** son nom).
 2. Le réseau Fabric **démarre tout seul** en 2 à 4 minutes.
@@ -40,7 +40,7 @@ bash tp.sh etat
 
 Le réseau repart **à zéro** à chaque réouverture du Codespace : les actifs créés avant un arrêt sont effacés.
 
-## 1. Créer un actif
+## 2. Créer un actif
 
 Choisissez un **identifiant** pour votre actif : celui donné à votre binôme (ex. `EG-101`) ou le nom que vous voulez. Règles : lettres sans accent, chiffres et tirets uniquement, **sans espace**, 2 à 20 caractères (`Groupe-3` fonctionne, `Groupe 3` et `Équipe` sont refusés). Gardez le même identifiant jusqu'à la fin. Ci-dessous, remplacez `EG-101` par le vôtre.
 
@@ -56,7 +56,7 @@ La ligne bleue montre la commande Fabric réellement envoyée : la demande part 
 
 **Q2.** Relevez le statut renvoyé. Combien de pairs ont enregistré la transaction ?
 
-## 2. Lire l'actif depuis Org1
+## 3. Lire l'actif depuis Org1
 
 ```bash
 bash tp.sh lire EG-101
@@ -64,7 +64,7 @@ bash tp.sh lire EG-101
 
 Un bloc entre accolades `{ }` s'affiche : ce sont les champs de l'actif. Relevez les lignes `"ID"` et `"Owner"` dans le **tableau du cahier** (ligne « Après la création »).
 
-## 3. Transférer l'actif à Org2
+## 4. Transférer l'actif à Org2
 
 ```bash
 bash tp.sh transferer EG-101 Org2
@@ -74,7 +74,7 @@ bash tp.sh transferer EG-101 Org2
 
 **Q3.** À quel moment la transaction est-elle *proposée*, puis *validée* ? Appuyez-vous sur ce qui s'affiche.
 
-## 4. Relire depuis Org2
+## 5. Relire depuis Org2
 
 ```bash
 bash tp.sh lire EG-101 2
@@ -84,7 +84,7 @@ Le `2` demande la lecture au pair d'Org2. Relevez `ID` et `Owner` dans le tablea
 
 **Q4.** Les deux organisations voient-elles le même état ? Qu'est-ce qui a changé, qu'est-ce qui n'a pas changé ?
 
-## 5. Contrôles
+## 6. Contrôles
 
 ```bash
 bash tp.sh creer EG-101
@@ -100,19 +100,19 @@ bash tp.sh liste
 
 **Q6.** Quels actifs voyez-vous ? Chaque binôme a **son propre réseau Fabric**, dans son propre Codespace : que verriez-vous si toute la classe partageait le même réseau ?
 
-## 6. Lire le code du contrat
+## 7. Lire le code du contrat
 
 Le code du contrat qui tourne sur votre réseau est dans **`Fabric/Contrat/smartcontract.go`**. Ouvrez-le dans l'explorateur de fichiers, à gauche de votre Codespace (dossier `Fabric`, puis `Contrat`), ou sur GitHub. Comme au TP4, chaque ligne de code est précédée d'un commentaire (`//`) qui l'explique. Le langage est le Go, mais vous n'avez rien à écrire : vous lisez.
 
 Repérez les fonctions appelées par le script : `CreateAsset` (`creer`), `ReadAsset` (`lire`), `TransferAsset` (`transferer`) et `GetAllAssets` (`liste`).
 
-**Q7.** Dans `CreateAsset`, quelle ligne produit le refus de l'étape 5 ? Qui choisit la valeur de `Owner` à la création ?
+**Q7.** Dans `CreateAsset`, quelle ligne produit le refus de l'étape 6 ? Qui choisit la valeur de `Owner` à la création ?
 
 **Q8.** Dans `TransferAsset`, quels contrôles ont lieu avant que `Owner` change ? Le contrat vérifie-t-il qui demande le transfert ? Sur un réseau partagé, que pourrait faire un autre binôme avec votre actif ? Comparez avec `definirAcces` du TP4.
 
 **Q9.** À discuter : le changement de `Owner` prouve une écriture dans le registre. **Prouve-t-il qu'un accès SCADA a été accordé ?** Qui contrôle réellement la session industrielle ?
 
-## En fin de séance
+## 8. En fin de séance
 
 ```bash
 bash tp.sh arreter
