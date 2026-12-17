@@ -12,10 +12,10 @@ Ce dépôt contient **tout ce qu'il faut pour la journée** : livrets de TP, cah
 | Moment | Consignes avec captures | Réponses |
 |---|---|---|
 | Matin · TP2 à TP4 (Remix) | [`Documents/Livret_TP2_TP4.pdf`](Documents/Livret_TP2_TP4.pdf) (ou la version Word `.docx`) | dans le livret |
-| Après-midi · TP Fabric (Codespace) | [`Fabric/Livret_TP_Fabric.pdf`](Fabric/Livret_TP_Fabric.pdf) | [`Documents/Cahier_Jour2.pdf`](Documents/Cahier_Jour2.pdf), page 4 |
-| Après-midi · cas EnergiaGrid | consignes en cours | [`Documents/Cahier_Jour2.pdf`](Documents/Cahier_Jour2.pdf), page 5 |
+| Après-midi · TP Fabric (Codespace) | [`Fabric/Livret_TP_Fabric.pdf`](Fabric/Livret_TP_Fabric.pdf) | [`Documents/Cahier_Jour2.pdf`](Documents/Cahier_Jour2.pdf), page 1 |
+| Après-midi · cas EnergiaGrid | consignes en cours | [`Documents/Cahier_Jour2.pdf`](Documents/Cahier_Jour2.pdf), page 2 |
 
-Le support du cours est dans [`Documents/Support_Jour2_sans_corriges.pdf`](Documents/Support_Jour2_sans_corriges.pdf). Les pages 1 à 3 du cahier ne servent plus : elles sont remplacées par le livret TP2-TP4.
+Le support du cours est dans [`Documents/Support_Jour2_sans_corriges.pdf`](Documents/Support_Jour2_sans_corriges.pdf). Le cahier ne sert que l'après-midi : le matin, tout se fait dans le livret TP2-TP4. Le dossier du projet fil rouge, *Projet_Fil_Rouge_TrustCyberChain*, est sur Moodle.
 
 ## Ouvrir l'environnement Fabric (TP Hyperledger)
 
