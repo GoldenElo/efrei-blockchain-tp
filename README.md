@@ -8,7 +8,7 @@ Bouton vert **Code** puis **Download ZIP**, puis décompressez l'archive.
 
 ## Ouvrir l'environnement Fabric (TP Hyperledger)
 
-Bouton vert **Code** → onglet **Codespaces** → **⋯** → **New with options**, machine **4-core**, puis **Create codespace**. À faire **le matin, à la pause de 10 h 20** : l'installation prend une dizaine de minutes. Il faut un compte GitHub (gratuit). Suivez ensuite [`Fabric/README.md`](Fabric/README.md).
+Bouton vert **Code** → onglet **Codespaces** → **⋯** → **New with options**, machine **4-core**, puis **Create codespace**. À faire **le matin, à la pause de 10 h 20** : l'installation prend une dizaine de minutes. Il faut un compte GitHub (gratuit). Rien à installer ni à cloner. Suivez ensuite le [livret du TP Fabric](Fabric/Livret_TP_Fabric.pdf) ou sa version courte [`Fabric/README.md`](Fabric/README.md).
 
 ## Contenu
 
@@ -17,10 +17,11 @@ Bouton vert **Code** → onglet **Codespaces** → **⋯** → **New with option
 | `Contrats/` | TP2 · registre d'habilitations | `TP2_Registre_Habilitations.sol` |
 | `Contrats/` | TP3 · jeton ERC-20 fictif | `TP3_Token_Efrei.sol` |
 | `Contrats/` | TP4 · contrôle d'accès | fichier n° 1 `TP4_Registre_Vulnerable.sol`, puis fichier n° 2 `TP4_Registre_Corrige.sol` |
-| `Fabric/` | TP Hyperledger Fabric | `README.md` (étapes) et `tp.sh` (commandes du TP) |
+| `Fabric/` | TP Hyperledger Fabric | `Livret_TP_Fabric.pdf` (consignes avec captures), `README.md` (version courte) et `tp.sh` (commandes du TP) |
+| `Fabric/Contrat/` | TP Hyperledger Fabric | `smartcontract.go`, le contrat déployé, commenté ligne par ligne |
 | `.devcontainer/` | TP Hyperledger Fabric | installation automatique du Codespace (à ne pas modifier) |
 
-Chaque ligne de code est précédée d'un commentaire (`//`) qui l'explique. Les consignes et les questions sont dans le livret de TP distribué en cours.
+Chaque ligne de code, Solidity comme Go, est précédée d'un commentaire (`//`) qui l'explique. Les consignes et les questions sont dans le livret de TP distribué en cours.
 
 Le réseau Fabric est le réseau de test officiel Hyperledger Fabric 2.5.16 (identités de test uniquement).
 
