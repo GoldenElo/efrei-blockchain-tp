@@ -6,7 +6,7 @@ Vous manipulez un **réseau Fabric de test** : deux organisations (Org1 et Org2)
 
 **Ce qu'il vous faut** : un navigateur et un compte GitHub (gratuit, à créer sur https://github.com/signup). **Rien à installer ni à télécharger, aucune commande `git clone`** : GitHub crée pour vous une machine en ligne (un « Codespace »), y copie les fichiers et installe Fabric tout seul. Aucun portefeuille, aucune donnée réelle.
 
-**Vos réponses** (questions Q1 à Q9) vont en **page 4 du cahier**.
+**Vos réponses** (questions Q1 à Q9) vont en **page 4 du cahier**. Les numéros des étapes de ce README diffèrent légèrement de ceux du livret ; les questions Q1 à Q9 sont les mêmes.
 
 ## 0. Ouvrir l'environnement : le matin, à la pause de 10 h 20
 
@@ -118,7 +118,7 @@ Repérez les fonctions appelées par le script : `CreateAsset` (`creer`), `ReadA
 bash tp.sh arreter
 ```
 
-Puis **arrêtez le Codespace** : cliquez sur le bouton bleu **Codespaces**, en bas à gauche, puis sur **Stop Current Codespace** (« Arrêter le codespace actuel »). Sinon il consomme votre quota gratuit. Supprimez-le sur https://github.com/codespaces quand vous n'en avez plus besoin.
+Puis **arrêtez le Codespace** : cliquez sur le bouton bleu **Codespaces**, en bas à gauche, puis sur **Stop Current Codespace**. Sinon il consomme votre quota gratuit. Supprimez-le sur https://github.com/codespaces quand vous n'en avez plus besoin.
 
 ## En cas de problème
 
