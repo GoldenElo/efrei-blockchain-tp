@@ -2,9 +2,20 @@
 
 Fichiers pédagogiques du Jour 2 (18 décembre 2026). Tous les contrats sont **fictifs**, sans valeur : les contrats Solidity tournent dans **Remix VM**, le TP Fabric dans un **GitHub Codespace**. Aucun portefeuille ni aucune clé personnelle ne sont nécessaires.
 
-## Télécharger les contrats (TP2 à TP4)
+## Tout télécharger
 
-Bouton vert **Code** puis **Download ZIP**, puis décompressez l'archive.
+Ce dépôt contient **tout ce qu'il faut pour la journée** : livrets de TP, cahier, support du cours et contrats.
+
+- Sans outil : bouton vert **Code** puis **Download ZIP**, puis décompressez l'archive.
+- Avec Git : `git clone https://github.com/GoldenElo/efrei-blockchain-tp.git`
+
+| Moment | Consignes avec captures | Réponses |
+|---|---|---|
+| Matin · TP2 à TP4 (Remix) | [`Documents/Livret_TP2_TP4.pdf`](Documents/Livret_TP2_TP4.pdf) (ou la version Word `.docx`) | dans le livret |
+| Après-midi · TP Fabric (Codespace) | [`Fabric/Livret_TP_Fabric.pdf`](Fabric/Livret_TP_Fabric.pdf) | [`Documents/Cahier_Jour2.pdf`](Documents/Cahier_Jour2.pdf), page 4 |
+| Après-midi · cas EnergiaGrid | consignes en cours | [`Documents/Cahier_Jour2.pdf`](Documents/Cahier_Jour2.pdf), page 5 |
+
+Le support du cours est dans [`Documents/Support_Jour2_sans_corriges.pdf`](Documents/Support_Jour2_sans_corriges.pdf). Les pages 1 à 3 du cahier ne servent plus : elles sont remplacées par le livret TP2-TP4.
 
 ## Ouvrir l'environnement Fabric (TP Hyperledger)
 
@@ -14,6 +25,7 @@ Bouton vert **Code** → onglet **Codespaces** → **⋯** → **New with option
 
 | Dossier | TP | Fichiers |
 |---|---|---|
+| `Documents/` | Toute la journée | livret TP2-TP4 (PDF et Word), cahier, support du cours |
 | `Contrats/` | TP2 · registre d'habilitations | `TP2_Registre_Habilitations.sol` |
 | `Contrats/` | TP3 · jeton ERC-20 fictif | `TP3_Token_Efrei.sol` |
 | `Contrats/` | TP4 · contrôle d'accès | fichier n° 1 `TP4_Registre_Vulnerable.sol`, puis fichier n° 2 `TP4_Registre_Corrige.sol` |
