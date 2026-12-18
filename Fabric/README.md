@@ -6,7 +6,7 @@ Vous manipulez un **réseau Fabric de test** : deux organisations (Org1 et Org2)
 
 **Ce qu'il vous faut** : un navigateur et un compte GitHub (gratuit, à créer sur https://github.com/signup). **Rien à installer ni à télécharger, aucune commande `git clone`** : GitHub crée pour vous une machine en ligne (un « Codespace »), y copie les fichiers et installe Fabric tout seul. Aucun portefeuille, aucune donnée réelle.
 
-**Vos réponses** (questions Q1 à Q9) vont en **page 1 du cahier** (`Documents/Cahier_Jour2.pdf`).
+**Vos réponses** (questions Q1 à Q9) : complétez directement la **version Word du livret**, [Livret_TP_Fabric.docx](Livret_TP_Fabric.docx), ou la **page 1 du cahier** (`Documents/Cahier_Jour2.pdf`).
 
 ## 0. Ouvrir l'environnement : le matin, à la pause de 10 h 20
 
